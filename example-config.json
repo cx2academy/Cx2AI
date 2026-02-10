@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "id": "example-ollama-llama2",
+      "provider": "ollama",
+      "name": "llama2",
+      "endpoint": "http://localhost:11434/api/generate",
+      "apiKey": "",
+      "specialization": "general",
+      "cost": "free",
+      "priority": 1,
+      "status": "idle",
+      "requests": 0,
+      "successes": 0,
+      "failures": 0,
+      "lastUsed": null,
+      "averageResponseTime": 0
+    },
+    {
+      "id": "example-groq-llama3",
+      "provider": "groq",
+      "name": "llama3-8b-8192",
+      "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+      "apiKey": "YOUR_GROQ_API_KEY_HERE",
+      "specialization": "lightweight",
+      "cost": "free",
+      "priority": 2,
+      "status": "idle",
+      "requests": 0,
+      "successes": 0,
+      "failures": 0,
+      "lastUsed": null,
+      "averageResponseTime": 0
+    },
+    {
+      "id": "example-together-mixtral",
+      "provider": "together",
+      "name": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "endpoint": "https://api.together.xyz/v1/chat/completions",
+      "apiKey": "YOUR_TOGETHER_API_KEY_HERE",
+      "specialization": "research",
+      "cost": "free",
+      "priority": 3,
+      "status": "idle",
+      "requests": 0,
+      "successes": 0,
+      "failures": 0,
+      "lastUsed": null,
+      "averageResponseTime": 0
+    },
+    {
+      "id": "example-huggingface-mistral",
+      "provider": "huggingface",
+      "name": "mistralai/Mistral-7B-Instruct-v0.2",
+      "endpoint": "https://api-inference.huggingface.co/models/mistralai/Mistral-7B-Instruct-v0.2",
+      "apiKey": "YOUR_HUGGINGFACE_TOKEN_HERE",
+      "specialization": "general",
+      "cost": "free",
+      "priority": 4,
+      "status": "idle",
+      "requests": 0,
+      "successes": 0,
+      "failures": 0,
+      "lastUsed": null,
+      "averageResponseTime": 0
+    }
+  ],
+  "stats": {
+    "totalRequests": 0,
+    "successfulRequests": 0,
+    "failedRequests": 0,
+    "totalCostSaved": 0
+  },
+  "exportDate": "2024-01-01T00:00:00.000Z",
+  "instructions": "Replace 'YOUR_API_KEY_HERE' with your actual API keys. For Ollama, make sure it's installed and running locally. You can remove models you don't want to use. Import this file using the 'Import Config' button in BizOptiPro."
+}
